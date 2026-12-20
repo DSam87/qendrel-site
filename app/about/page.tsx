@@ -9,7 +9,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Cendrel is a digital growth agency for small and local businesses — built to help you be found, trusted, and chosen.",
+    "Qendrel is a digital growth agency for small and local businesses — built to help you be found, trusted, and chosen.",
 };
 
 const values = [
@@ -39,9 +39,9 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About Cendrel"
+        eyebrow="About Qendrel"
         title="A small team, a sharp focus, a local point of view."
-        description="Cendrel was built for small and local businesses that deserve better than templated websites, forgotten Google listings, and invisible search presence."
+        description="Qendrel was built for small and local businesses that deserve better than templated websites, forgotten Google listings, and invisible search presence."
       />
 
       {/* Story */}
@@ -60,12 +60,12 @@ export default function AboutPage() {
                     online. They rely on word of mouth while their competitors get the clicks.
                   </p>
                   <p>
-                    Cendrel exists to fix that. We combine the three disciplines that actually move
+                    Qendrel exists to fix that. We combine the three disciplines that actually move
                     local businesses forward — websites, Google Business Profiles, and local SEO —
                     and apply them with the discipline of a product team.
                   </p>
                   <p>
-                    It's a focused practice on purpose. Depth beats breadth, and local businesses
+                    It&apos;s a focused practice on purpose. Depth beats breadth, and local businesses
                     deserve a partner that actually understands their world.
                   </p>
                 </div>
@@ -84,7 +84,7 @@ export default function AboutPage() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/social/social-profile.png"
-                  alt="Cendrel — built for local businesses"
+                  alt="Qendrel — built for local businesses"
                   className="absolute inset-0 h-full w-full object-cover opacity-90 mix-blend-luminosity"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/30 to-transparent" aria-hidden="true" />
@@ -135,7 +135,7 @@ export default function AboutPage() {
                 Three disciplines, one team.
               </h2>
               <p className="mt-5 leading-relaxed text-silver-soft">
-                We don't outsource or hand out work to strangers. The same team that advises you is
+                We don&apos;t outsource or hand out work to strangers. The same team that advises you is
                 the team that builds your website, optimizes your listing, and tracks your rankings.
               </p>
               <ul className="mt-8 space-y-4">
@@ -159,7 +159,7 @@ export default function AboutPage() {
           <Reveal delay={150} className="grid gap-5">
             <div className="glass rounded-2xl p-7">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-silver">Who we serve</p>
-              <p className="mt-3 text-lg font-semibold leading-snug text-white">Local businesses that can't afford to be invisible.</p>
+              <p className="mt-3 text-lg font-semibold leading-snug text-white">Local businesses that can&apos;t afford to be invisible.</p>
               <p className="mt-3 text-sm leading-relaxed text-silver-soft">
                 Restaurants, salons, trades, clinics, retail, and professional services — anyone whose
                 customers come from the neighborhood, not the internet at large.
@@ -169,7 +169,7 @@ export default function AboutPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-silver">What you get</p>
               <p className="mt-3 text-lg font-semibold leading-snug text-white">A partner, not a vendor.</p>
               <p className="mt-3 text-sm leading-relaxed text-silver-soft">
-                Clear communication, honest timelines, and ongoing support. You're never left alone
+                Clear communication, honest timelines, and ongoing support. You&apos;re never left alone
                 after launch.
               </p>
             </div>

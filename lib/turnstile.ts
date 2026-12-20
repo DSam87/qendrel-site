@@ -3,7 +3,10 @@ const SITEVERIFY_ENDPOINT =
 const SITEVERIFY_TIMEOUT_MS = 10_000;
 const MAX_TOKEN_LENGTH = 2048;
 const CONTACT_ACTION = "contact";
-const CONTACT_HOSTNAMES = new Set(["getcendrel.com", "www.getcendrel.com"]);
+const CONTACT_HOSTNAMES = new Set([
+  "qendrel.com",
+  "www.qendrel.com",
+]);
 
 // Official Cloudflare test credentials. These are public and never valid here
 // in production. See https://developers.cloudflare.com/turnstile/troubleshooting/testing/

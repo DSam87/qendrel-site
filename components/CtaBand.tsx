@@ -16,7 +16,7 @@ export function CtaBand() {
               Get found. Build trust. <span className="text-shine">Grow your business.</span>
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-silver-soft md:text-lg">
-              30 minutes, straight talk, zero pressure. We'll tell you what's missing from your
+              30 minutes, straight talk, zero pressure. We&apos;ll tell you what&apos;s missing from your
               online presence and what a clear path forward looks like.
             </p>
             <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">

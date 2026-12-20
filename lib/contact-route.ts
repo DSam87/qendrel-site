@@ -18,7 +18,7 @@ import type { TurnstileVerifier, TurnstileVerificationResult } from "./turnstile
 export const MAX_BODY_BYTES = 32 * 1024;
 
 /** Fixed, server-controlled subject for incoming consultation requests. */
-export const CONTACT_SUBJECT = "New Cendrel Consultation Request";
+export const CONTACT_SUBJECT = "New Qendrel Consultation Request";
 
 /** Configuration required to send a contact email. */
 export interface ContactSubmissionConfig {

@@ -14,12 +14,12 @@ export interface SiteData {
 }
 
 export const site: SiteData = {
-  name: "Cendrel",
+  name: "Qendrel",
   tagline: "Get found. Build trust. Grow your business.",
   description:
-    "Cendrel is a digital growth agency for small and local businesses. We design fast websites, manage Google Business Profiles, and build local search presence — so customers find you first.",
-  url: "https://cendrel.co",
-  email: "sam@getcendrel.com",
+    "Qendrel is a digital growth agency for small and local businesses. We design fast websites, manage Google Business Profiles, and build local search presence — so customers find you first.",
+  url: "https://www.qendrel.com",
+  email: "sam@qendrel.com",
 };
 
 export const navLinks = [
@@ -136,8 +136,8 @@ export const services: Service[] = [
 
 export const faqItems = [
   {
-    q: "What does Cendrel do?",
-    a: "Cendrel is a digital growth agency for small and local businesses. We build fast, modern websites, manage your Google Business Profile, and run local SEO — so your business is found and trusted in your community.",
+    q: "What does Qendrel do?",
+    a: "Qendrel is a digital growth agency for small and local businesses. We build fast, modern websites, manage your Google Business Profile, and run local SEO — so your business is found and trusted in your community.",
   },
   {
     q: "How much does a project cost?",

@@ -10,7 +10,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Capabilities",
   description:
-    "A look at the work Cendrel builds — fast websites, optimized Google Business Profiles, and local search presence for small and local businesses.",
+    "A look at the work Qendrel builds — fast websites, optimized Google Business Profiles, and local search presence for small and local businesses.",
 };
 
 const capabilityLabel = (slug: string) => {
@@ -25,7 +25,7 @@ export default function PortfolioPage() {
       <PageHero
         eyebrow="Capabilities"
         title="The work behind the growth."
-        description="No fake client logos — instead, a clear look at the three capabilities Cendrel delivers: fast websites, optimized local listings, and search presence built to win."
+        description="No fake client logos — instead, a clear look at the three capabilities Qendrel delivers: fast websites, optimized local listings, and search presence built to win."
       />
 
       {/* Capability showcase */}
@@ -42,7 +42,7 @@ export default function PortfolioPage() {
               </div>
               <p className="max-w-md text-silver-soft leading-relaxed">
                 Each capability is a production-grade deliverable — not a draft, not a template.
-                Here's what that looks like in practice.
+                Here&apos;s what that looks like in practice.
               </p>
             </div>
           </Reveal>

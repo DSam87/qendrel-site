@@ -24,8 +24,8 @@ const validPayload: ContactPayload = {
 
 const config = {
   apiKey: "re_test_fake",
-  from: "hello@getcendrel.com",
-  to: "sam@getcendrel.com",
+  from: "hello@notifications.qendrel.com",
+  to: "sam@qendrel.com",
   turnstileSecretKey: "re_test_secret",
 };
 
@@ -73,7 +73,7 @@ function passingVerifier(): TurnstileVerifier {
 
 test("exposes the 32 KiB body limit and fixed subject constants", () => {
   assert.equal(MAX_BODY_BYTES, 32 * 1024);
-  assert.equal(CONTACT_SUBJECT, "New Cendrel Consultation Request");
+  assert.equal(CONTACT_SUBJECT, "New Qendrel Consultation Request");
 });
 
 test("returns 200 with an email id for a valid payload", async () => {
@@ -108,8 +108,8 @@ test("sends a plain-text email with server-controlled from/to, customer replyTo,
   assert.ok(received, "Resend.send should have been called");
 
   // Server-controlled sender and fixed recipient.
-  assert.equal(received.from, "hello@getcendrel.com");
-  assert.equal(received.to, "sam@getcendrel.com");
+  assert.equal(received.from, "hello@notifications.qendrel.com");
+  assert.equal(received.to, "sam@qendrel.com");
   assert.equal(received.subject, CONTACT_SUBJECT);
 
   // Reply-To is the validated customer email.
@@ -523,10 +523,13 @@ test("treats a missing body token as a failed check (400)", async () => {
 });
 
 test("real verification gates Resend for rejected production submissions", async (t) => {
-  const valid = { success: true, action: "contact", hostname: "getcendrel.com", "error-codes": [] };
+  const valid = { success: true, action: "contact", hostname: "qendrel.com", "error-codes": [] };
   const cases = [
     { name: "missing token", token: undefined, status: 400 },
     { name: "wrong hostname", response: { ...valid, hostname: "untrusted.example" }, status: 400 },
+    ...["example.net", "www.example.net", "example.org", "www.example.org"].map((hostname) => ({
+      name: `unauthorized hostname ${hostname}`, response: { ...valid, hostname }, status: 400,
+    })),
     { name: "missing hostname", response: { ...valid, hostname: undefined }, status: 400 },
     { name: "wrong action", response: { ...valid, action: "signup" }, status: 400 },
     { name: "missing action", response: { ...valid, action: undefined }, status: 400 },

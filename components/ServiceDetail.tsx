@@ -40,7 +40,7 @@ export function ServiceDetail({ service }: { service: Service }) {
           <div className="grid gap-14 lg:grid-cols-12">
             <Reveal className="lg:col-span-5">
               <div className="lg:sticky lg:top-32">
-                <p className="eyebrow">What's included</p>
+                <p className="eyebrow">What&apos;s included</p>
                 <h2 id="included-heading" className="heading-display mt-5 text-3xl text-off-white md:text-4xl">
                   Everything you need to be found — and chosen.
                 </h2>

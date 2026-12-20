@@ -1,5 +1,5 @@
 {
-  "name": "cendrel-site",
+  "name": "qendrel-site",
   "version": "0.1.0",
   "dependencies": {
     "next": "^16.4.6",
@@ -23,6 +23,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "test": "node --experimental-strip-types --test \"lib/*.test.ts\"",
     "typecheck": "tsc --noEmit"
   }
 }

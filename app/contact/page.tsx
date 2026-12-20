@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Book a free consultation with Cendrel — web development, Google Business Profile management, and local SEO for small and local businesses.",
+    "Book a free consultation with Qendrel — web development, Google Business Profile management, and local SEO for small and local businesses.",
 };
 
 const expectations = [

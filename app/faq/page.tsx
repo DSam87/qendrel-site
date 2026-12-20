@@ -10,7 +10,7 @@ import { faqItems } from "@/lib/site";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Straight answers about Cendrel — services, pricing, timelines, and how we work with small and local businesses.",
+    "Straight answers about Qendrel — services, pricing, timelines, and how we work with small and local businesses.",
 };
 
 export default function FaqPage() {
@@ -19,7 +19,7 @@ export default function FaqPage() {
       <PageHero
         eyebrow="FAQ"
         title="Questions, answered honestly."
-        description="No marketing fluff — just straight answers about what Cendrel does, how it works, and what to expect."
+        description="No marketing fluff — just straight answers about what Qendrel does, how it works, and what to expect."
       />
 
       <section className="relative pb-8 md:pb-14" aria-label="Frequently asked questions">
@@ -28,10 +28,10 @@ export default function FaqPage() {
             <div className="lg:sticky lg:top-32">
               <p className="eyebrow">Still curious?</p>
               <h2 className="heading-display mt-5 text-3xl text-off-white md:text-4xl">
-                Didn't find your answer?
+                Didn&apos;t find your answer?
               </h2>
               <p className="mt-5 text-silver-soft leading-relaxed">
-                Every business is different. Book a consultation and we'll talk through your specific
+                Every business is different. Book a consultation and we&apos;ll talk through your specific
                 questions — no pressure either way.
               </p>
               <Link href="/contact" className="btn btn-primary mt-8">

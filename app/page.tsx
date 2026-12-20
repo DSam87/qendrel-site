@@ -95,18 +95,18 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Cendrel */}
+      {/* Why Qendrel */}
       <section className="relative py-24 md:py-32" aria-labelledby="why-heading">
         <div className="shell">
           <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
             <Reveal>
               <div>
-                <p className="eyebrow">Why Cendrel</p>
+                <p className="eyebrow">Why Qendrel</p>
                 <h2 id="why-heading" className="heading-display mt-5 text-4xl text-off-white md:text-5xl">
                   Built for local businesses, <span className="text-shine">not for everyone.</span>
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-silver-soft">
-                  We don't do generic "marketing". We focus on the three disciplines that actually
+                  We don&apos;t do generic &quot;marketing&quot;. We focus on the three disciplines that actually
                   move local businesses forward — and we apply them with the discipline of a
                   product team.
                 </p>
@@ -144,7 +144,7 @@ export default function Home() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/social/social-profile.png"
-                  alt="Cendrel — built for local businesses"
+                  alt="Qendrel — built for local businesses"
                   className="absolute inset-0 h-full w-full object-cover opacity-90 mix-blend-luminosity"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-midnight via-midnight/40 to-transparent" aria-hidden="true" />

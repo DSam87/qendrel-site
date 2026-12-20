@@ -9,7 +9,7 @@ const input: TurnstileVerifyInput = {
   siteKey: "fake-production-sitekey",
   isProduction: true,
 };
-const success = { success: true, action: "contact", hostname: "getcendrel.com", "error-codes": [] };
+const success = { success: true, action: "contact", hostname: "qendrel.com", "error-codes": [] };
 const passingTestSecret = "1x0000000000000000000000000000000AA";
 
 function verifyResponse(body: unknown, overrides?: Partial<TurnstileVerifyInput>) {
@@ -20,12 +20,12 @@ function verifyResponse(body: unknown, overrides?: Partial<TurnstileVerifyInput>
   });
 }
 
-test("accepts only the two exact Cendrel hostnames for a production contact action", async () => {
-  for (const hostname of ["getcendrel.com", "www.getcendrel.com"]) {
+test("accepts only the two exact Qendrel hostnames for a production contact action", async () => {
+  for (const hostname of ["qendrel.com", "www.qendrel.com"]) {
     assert.equal((await verifyResponse({ ...success, hostname })).ok, true);
   }
-  for (const hostname of [undefined, "", null, 1, "example.com", "getcendrel.com.attacker.test",
-    "https://getcendrel.com", "getcendrel.com:443", "www.getcendrel.com."]) {
+  for (const hostname of [undefined, "", null, 1, "example.com", "qendrel.com.attacker.test",
+    "https://qendrel.com", "qendrel.com:443", "www.qendrel.com.", "preview.qendrel.com"]) {
     const result = await verifyResponse({ ...success, hostname });
     assert.ok(!result.ok, String(hostname));
     assert.equal(result.reason, "hostname_mismatch", String(hostname));
@@ -34,6 +34,14 @@ test("accepts only the two exact Cendrel hostnames for a production contact acti
     const result = await verifyResponse({ ...success, action });
     assert.ok(!result.ok);
     assert.equal(result.reason, "action_mismatch");
+  }
+});
+
+test("rejects unrelated hostnames in production", async () => {
+  for (const hostname of ["example.net", "www.example.net", "example.org", "www.example.org"]) {
+    const result = await verifyResponse({ ...success, hostname });
+    assert.ok(!result.ok, hostname);
+    assert.equal(result.reason, "hostname_mismatch", hostname);
   }
 });
 
