@@ -13,7 +13,7 @@ export const pricingPackages: PricingPackage[] = [
     name: "Business Website",
     description:
       "A professional website built from scratch — designed for local businesses that need to be found, trusted, and chosen.",
-    price: "$750",
+    price: "$499",
     billingFrequency: "one-time",
     features: [
       "Up to 5 pages",
@@ -30,7 +30,7 @@ export const pricingPackages: PricingPackage[] = [
     name: "Website Maintenance",
     description:
       "Keep your site secure, fast, and up to date with reliable hosting, updates, and technical support.",
-    price: "$149",
+    price: "$89",
     billingFrequency: "/month",
     features: [
       "Website hosting",
